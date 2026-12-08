@@ -2,7 +2,7 @@
 
 **Assembled by AxiomProver.**
 
-Formalization of *Kitaoka's conjecture on universal quadratic forms is true* by Vítězslav Kala, Scott Duke Kominers, Martí Oller and Pavlo Yatsyna [KKOY].
+Formalization of *Kitaoka's conjecture on universal quadratic forms is true* by Vítězslav Kala, Scott Duke Kominers, Martí Oller and Pavlo Yatsyna [arXiv:2611.37744v1](https://arxiv.org/abs/2611.37744v1).
 
 The tables below distinguish the literature results assumed by the public theorems from background results proved in Lean. Their statements are collected in [External.lean](KitaokaConjecture/External.lean).
 
